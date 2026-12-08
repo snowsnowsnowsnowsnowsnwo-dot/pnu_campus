@@ -1,0 +1,26 @@
+﻿조회 시각(KST),도서관,열람실 ID,층,열람실,전체 좌석,사용 중,잔여 좌석,사용 불가,이용률(%),배정 상태,안내,출처 URL
+2026-12-08 16:18:51,새벽벌도서관,3,1,새벽누리-열람존,73,73,0,0,100.0,배정 가능,,https://lib.pusan.ac.kr/pyxis-api/1/seat-rooms?roomTypeId=5&smufMethodCode=PC&buildingId=2&branchId=2
+2026-12-08 16:18:51,새벽벌도서관,2,1,새벽누리-미디어존,5,5,0,0,100.0,배정 가능,,https://lib.pusan.ac.kr/pyxis-api/1/seat-rooms?roomTypeId=5&smufMethodCode=PC&buildingId=2&branchId=2
+2026-12-08 16:18:51,새벽벌도서관,7,2,새벽별당[24h]-A,115,115,0,4,100.0,배정 가능,,https://lib.pusan.ac.kr/pyxis-api/1/seat-rooms?roomTypeId=5&smufMethodCode=PC&buildingId=2&branchId=2
+2026-12-08 16:18:51,새벽벌도서관,8,2,새벽별당[24h]-B,96,96,0,0,100.0,배정 가능,,https://lib.pusan.ac.kr/pyxis-api/1/seat-rooms?roomTypeId=5&smufMethodCode=PC&buildingId=2&branchId=2
+2026-12-08 16:18:51,새벽벌도서관,69,2,1열람실,362,362,0,1,100.0,배정 가능,,https://lib.pusan.ac.kr/pyxis-api/1/seat-rooms?roomTypeId=5&smufMethodCode=PC&buildingId=2&branchId=2
+2026-12-08 16:18:51,새벽벌도서관,9,3,2열람실-A,112,56,56,0,50.0,배정 가능,,https://lib.pusan.ac.kr/pyxis-api/1/seat-rooms?roomTypeId=5&smufMethodCode=PC&buildingId=2&branchId=2
+2026-12-08 16:18:51,새벽벌도서관,10,3,2열람실-B,212,86,126,0,40.6,배정 가능,,https://lib.pusan.ac.kr/pyxis-api/1/seat-rooms?roomTypeId=5&smufMethodCode=PC&buildingId=2&branchId=2
+2026-12-08 16:18:51,새벽벌도서관,12,3,2열람실-D,110,28,82,0,25.5,배정 가능,,https://lib.pusan.ac.kr/pyxis-api/1/seat-rooms?roomTypeId=5&smufMethodCode=PC&buildingId=2&branchId=2
+2026-12-08 16:18:51,새벽벌도서관,11,3,2열람실-C,214,82,132,0,38.3,배정 가능,,https://lib.pusan.ac.kr/pyxis-api/1/seat-rooms?roomTypeId=5&smufMethodCode=PC&buildingId=2&branchId=2
+2026-12-08 16:18:51,새벽벌도서관,15,4,3열람실-A,120,90,30,0,75.0,배정 가능,,https://lib.pusan.ac.kr/pyxis-api/1/seat-rooms?roomTypeId=5&smufMethodCode=PC&buildingId=2&branchId=2
+2026-12-08 16:18:51,새벽벌도서관,16,4,3열람실-B,74,54,20,0,73.0,배정 가능,,https://lib.pusan.ac.kr/pyxis-api/1/seat-rooms?roomTypeId=5&smufMethodCode=PC&buildingId=2&branchId=2
+2026-12-08 16:18:51,새벽벌도서관,17,4,3열람실-C,124,67,57,0,54.0,배정 가능,,https://lib.pusan.ac.kr/pyxis-api/1/seat-rooms?roomTypeId=5&smufMethodCode=PC&buildingId=2&branchId=2
+2026-12-08 16:18:51,새벽벌도서관,18,4,3열람실-D,254,149,105,0,58.7,배정 가능,,https://lib.pusan.ac.kr/pyxis-api/1/seat-rooms?roomTypeId=5&smufMethodCode=PC&buildingId=2&branchId=2
+2026-12-08 16:18:51,새벽벌도서관,13,4,노트북열람실-A,204,172,32,0,84.3,배정 가능,,https://lib.pusan.ac.kr/pyxis-api/1/seat-rooms?roomTypeId=5&smufMethodCode=PC&buildingId=2&branchId=2
+2026-12-08 16:18:51,새벽벌도서관,14,4,노트북열람실-B,168,141,27,0,83.9,배정 가능,,https://lib.pusan.ac.kr/pyxis-api/1/seat-rooms?roomTypeId=5&smufMethodCode=PC&buildingId=2&branchId=2
+2026-12-08 16:18:51,새벽벌도서관,19,4,대학원캐럴실,11,11,0,0,100.0,배정 가능,,https://lib.pusan.ac.kr/pyxis-api/1/seat-rooms?roomTypeId=5&smufMethodCode=PC&buildingId=2&branchId=2
+2026-12-08 16:18:51,중앙도서관,74,1,PC,12,4,8,3,33.3,배정 가능,,https://lib.pusan.ac.kr/pyxis-api/1/seat-rooms?roomTypeId=18&smufMethodCode=PC&buildingId=1&branchId=1
+2026-12-08 16:18:51,미리내열람실,20,3,숲열람실,40,40,0,0,100.0,배정 가능,,https://lib.pusan.ac.kr/pyxis-api/1/seat-rooms?roomTypeId=6&smufMethodCode=PC&buildingId=3&branchId=2
+2026-12-08 16:18:51,미리내열람실,21,3,나무열람실,48,46,2,8,95.8,배정 가능,,https://lib.pusan.ac.kr/pyxis-api/1/seat-rooms?roomTypeId=6&smufMethodCode=PC&buildingId=3&branchId=2
+2026-12-08 16:18:51,미리내열람실,22,4,아카데미아-열람실,64,18,46,0,28.1,배정 가능,,https://lib.pusan.ac.kr/pyxis-api/1/seat-rooms?roomTypeId=6&smufMethodCode=PC&buildingId=3&branchId=2
+2026-12-08 16:18:51,미리내열람실,23,4,아카데미아-캐럴실-A,17,16,1,0,94.1,배정 가능,,https://lib.pusan.ac.kr/pyxis-api/1/seat-rooms?roomTypeId=6&smufMethodCode=PC&buildingId=3&branchId=2
+2026-12-08 16:18:51,미리내열람실,24,4,아카데미아-캐럴실-B,9,5,4,0,55.6,배정 가능,,https://lib.pusan.ac.kr/pyxis-api/1/seat-rooms?roomTypeId=6&smufMethodCode=PC&buildingId=3&branchId=2
+2026-12-08 16:18:55,의생명과학도서관,25,1,행림별당,91,87,4,0,95.6,배정 가능,,https://lib.pusan.ac.kr/pyxis-api/1/seat-rooms?roomTypeId=7&smufMethodCode=PC&buildingId=4&branchId=4
+2026-12-08 16:18:55,나노생명과학도서관,26,1,미르마루,128,67,61,0,52.3,배정 가능,,https://lib.pusan.ac.kr/pyxis-api/1/seat-rooms?roomTypeId=8&smufMethodCode=PC&buildingId=5&branchId=5
+2026-12-08 16:18:55,나노생명과학도서관,27,2,집중열람실,108,11,97,0,10.2,배정 가능,,https://lib.pusan.ac.kr/pyxis-api/1/seat-rooms?roomTypeId=8&smufMethodCode=PC&buildingId=5&branchId=5
